@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+
+    <!--
+      CONTENT SECURITY POLICY (produção)
+      - default-src 'none'  → tudo bloqueado por padrão; liberamos só o necessário.
+      - script-src 'self'   → sem inline scripts, sem eval, sem CDNs.
+      - style-src 'self'    → CSS do bundle. Bindings :style do Vue usam CSSOM (permitido).
+      - img-src data: blob: → previews do uploader e exportação via html-to-image.
+      - connect-src         → API própria + Supabase (ajuste o project ref).
+      - form-action 'none'  → nenhum <form> nativo envia para fora (tudo via JS validado).
+      - object-src 'none' / base-uri 'none' → bloqueia plugins e sequestro de <base>.
+      ATENÇÃO: frame-ancestors, report-to e sandbox são IGNORADOS em <meta>.
+      Envie a mesma política como HEADER HTTP no host (ver docs/HARDENING.md).
+    -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://*.supabase.co; manifest-src 'self'; worker-src 'self'; form-action 'none'; base-uri 'none'; object-src 'none'; upgrade-insecure-requests"
+    />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+
+    <meta name="theme-color" content="#e11d48" />
+    <meta name="description" content="Agende seu horário de beleza em poucos toques." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <title>Beleza Pro</title>
+  </head>
+  <body class="bg-gray-50 antialiased">
+    <noscript>Ative o JavaScript para usar o app.</noscript>
+    <div id="app"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

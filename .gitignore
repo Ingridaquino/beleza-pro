@@ -1,0 +1,22 @@
+# Dependências e builds
+node_modules/
+dist/
+dist-artifact/
+*.tsbuildinfo
+
+# Variáveis de ambiente (nunca versionar segredos)
+.env
+.env.*
+!.env.example
+*.local
+
+# Sistema / editores
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Logs
+npm-debug.log*
+*.log

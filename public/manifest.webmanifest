@@ -1,0 +1,10 @@
+{
+  "name": "Beleza Pro",
+  "short_name": "BelezaPro",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f9fafb",
+  "theme_color": "#e11d48",
+  "lang": "pt-BR",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
